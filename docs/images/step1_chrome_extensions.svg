@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="100%" height="100%" style="background-color:#0F172A; font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+  <defs>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <!-- Chrome Browser Top Bar Mockup -->
+  <rect x="30" y="25" width="840" height="310" rx="10" fill="#1E293B" filter="url(#shadow)"/>
+  
+  <!-- Window Header -->
+  <rect x="30" y="25" width="840" height="42" rx="10" fill="#334155"/>
+  <circle cx="55" cy="46" r="6" fill="#EF4444"/>
+  <circle cx="75" cy="46" r="6" fill="#F59E0B"/>
+  <circle cx="95" cy="46" r="6" fill="#10B981"/>
+  <text x="450" y="51" font-size="13" font-weight="600" fill="#94A3B8" text-anchor="middle">Google Chrome - Address Bar</text>
+
+  <!-- Omnibox (Address Bar) -->
+  <g transform="translate(60, 90)">
+    <rect width="780" height="50" rx="8" fill="#0F172A" stroke="#3B82F6" stroke-width="2"/>
+    <text x="25" y="32" font-size="18" font-family="Consolas, monospace" fill="#60A5FA" font-weight="bold">chrome://extensions</text>
+    <rect x="680" y="10" width="80" height="30" rx="4" fill="#3B82F6"/>
+    <text x="720" y="30" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Enter ↵</text>
+  </g>
+
+  <!-- Instruction Notes -->
+  <rect x="60" y="170" width="780" height="135" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+  <text x="85" y="205" font-size="15" font-weight="bold" fill="#38BDF8">Step 1: Open Extensions Page</text>
+  <text x="85" y="235" font-size="13" fill="#CBD5E1">1. Open Google Chrome, Microsoft Edge, or Brave browser.</text>
+  <text x="85" y="260" font-size="13" fill="#CBD5E1">2. Click the URL bar, type <tspan fill="#60A5FA" font-weight="bold">chrome://extensions</tspan> (or <tspan fill="#60A5FA" font-weight="bold">edge://extensions</tspan>), and press Enter.</text>
+  <text x="85" y="285" font-size="13" fill="#94A3B8">This will open your browser extensions management dashboard directly.</text>
+</svg>

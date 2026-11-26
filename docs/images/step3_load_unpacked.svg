@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="100%" height="100%" style="background-color:#0F172A; font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+  <defs>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0F172A" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <rect x="30" y="25" width="840" height="310" rx="10" fill="#1E293B" filter="url(#shadow)"/>
+  
+  <!-- Window Header -->
+  <rect x="30" y="25" width="840" height="42" rx="10" fill="#334155"/>
+  <circle cx="55" cy="46" r="6" fill="#EF4444"/>
+  <circle cx="75" cy="46" r="6" fill="#F59E0B"/>
+  <circle cx="95" cy="46" r="6" fill="#10B981"/>
+  <text x="140" y="51" font-size="14" font-weight="bold" fill="#F8FAFC">Extensions Top Toolbar</text>
+
+  <!-- Button Bar -->
+  <g transform="translate(60, 85)">
+    <!-- 1. Load unpacked Button (Highlighted) -->
+    <g transform="translate(0, 0)">
+      <rect width="170" height="42" rx="6" fill="#2563EB" stroke="#60A5FA" stroke-width="2"/>
+      <text x="85" y="26" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Load unpacked</text>
+    </g>
+
+    <!-- 2. Pack extension Button -->
+    <g transform="translate(185, 0)">
+      <rect width="150" height="42" rx="6" fill="#334155"/>
+      <text x="75" y="26" font-size="13" fill="#94A3B8" text-anchor="middle">Pack extension</text>
+    </g>
+
+    <!-- 3. Update Button -->
+    <g transform="translate(350, 0)">
+      <rect width="100" height="42" rx="6" fill="#334155"/>
+      <text x="50" y="26" font-size="13" fill="#94A3B8" text-anchor="middle">Update</text>
+    </g>
+  </g>
+
+  <!-- Pointing Callout -->
+  <g transform="translate(110, 135)">
+    <path d="M 35 30 L 35 10 L 45 10 L 35 0 L 25 10 L 35 10 Z" fill="#60A5FA"/>
+  </g>
+
+  <!-- Instructions Box -->
+  <rect x="60" y="170" width="780" height="135" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+  <text x="85" y="205" font-size="15" font-weight="bold" fill="#38BDF8">Step 3: Click "Load unpacked" &amp; Select Folder</text>
+  <text x="85" y="235" font-size="13" fill="#CBD5E1">1. Click the blue <tspan fill="#60A5FA" font-weight="bold">"Load unpacked"</tspan> button located at the top-left.</text>
+  <text x="85" y="260" font-size="13" fill="#CBD5E1">2. In the folder browser window, navigate to and select the extracted project folder:</text>
+  <text x="85" y="285" font-size="13" font-family="Consolas, monospace" fill="#A7F3D0">   D:\pod-auto-submit-extension   (or your cloned repo folder)</text>
+</svg>

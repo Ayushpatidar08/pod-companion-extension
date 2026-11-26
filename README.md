@@ -64,49 +64,42 @@ Students using the Pod.ai academic portal frequently face three repetitive frict
 
 ---
 
-## 4. Installation and Setup Guide
+## 4. Visual Step-by-Step Installation Guide
 
-Follow these steps to install and run the extension on your computer.
+Follow these simple steps with pictures to install and run the extension on your browser.
 
-### Prerequisites
-- Google Chrome, Microsoft Edge, Brave, or any Chromium-based desktop browser.
-- An active student login on your college Pod.ai portal (e.g., `medicaps.pod.ai`).
+### Step 1: Open Chrome Extensions Page
+Open your Chrome, Edge, or Brave browser. In the address bar, type `chrome://extensions` and press **Enter**.
 
----
-
-### Step 1: Download or Clone the Repository
-
-#### Option A: Using Git (Recommended)
-Open your terminal (PowerShell or Command Prompt) and run:
-```bash
-git clone https://github.com/Ayushpatidar08/pod-companion-extension.git
-```
-
-#### Option B: Download as ZIP
-1. Go to the GitHub repository page: `https://github.com/Ayushpatidar08/pod-companion-extension`
-2. Click the green **Code** button and select **Download ZIP**.
-3. Extract the downloaded ZIP file to a folder on your computer (for example: `D:\pod-companion-extension`).
+![Step 1 - Open Extensions Page](docs/images/step1_chrome_extensions.png)
 
 ---
 
-### Step 2: Load the Extension into Google Chrome
+### Step 2: Turn ON Developer Mode
+Look at the top-right corner of the Extensions dashboard and toggle the **Developer mode** switch to **ON**.
 
-1. Open Google Chrome and enter this address in the URL bar:
-   ```text
-   chrome://extensions/
-   ```
-2. Enable **Developer mode** by toggling the switch in the top-right corner.
-3. Click the **Load unpacked** button in the top-left corner.
-4. Select the project folder (the folder containing `manifest.json`, e.g., `d:\pod-auto-submit-extension` or your cloned folder).
-5. The extension card titled **Pod Auto-Submit** will now appear in your extensions list.
-6. Click the Extensions (puzzle piece) icon on the top-right toolbar of Chrome and pin the extension for quick access.
+![Step 2 - Enable Developer Mode](docs/images/step2_developer_mode.png)
+
+---
+
+### Step 3: Click "Load unpacked" and Select Folder
+Click the **Load unpacked** button in the top-left toolbar. In the folder picker window, select your project folder (for example: `D:\pod-auto-submit-extension`).
+
+![Step 3 - Load Unpacked](docs/images/step3_load_unpacked.png)
+
+---
+
+### Step 4: Verify and Pin the Extension
+The **Pod Auto-Submit** extension card will appear in your list. Click the puzzle icon in Chrome toolbar and pin the extension for 1-click access.
+
+![Step 4 - Pin and Ready](docs/images/step4_pin_and_ready.png)
 
 ---
 
 ## 5. User Workflow (How to Use)
 
 ### Checking Attendance
-1. Ensure you are logged into your Pod.ai portal in Chrome.
+1. Ensure you are logged into your Pod.ai portal in Chrome (`medicaps.pod.ai`).
 2. Click the extension icon in your toolbar.
 3. Click the **Attendance** tab at the bottom.
 4. View your subject-wise percentages and required classes calculation. Click **Refresh Attendance** if needed.
@@ -140,6 +133,12 @@ pod-companion-extension/
 ├── popup.js            # UI logic, caching, multi-format merger & compression
 ├── content.js          # In-page DOM automation script for Pod.ai portal
 ├── background.js       # Background service worker, cookie handling & API proxy
+├── docs/               # Visual installation guides and screenshots
+│   └── images/
+│       ├── step1_chrome_extensions.png
+│       ├── step2_developer_mode.png
+│       ├── step3_load_unpacked.png
+│       └── step4_pin_and_ready.png
 ├── libs/               # Local vendored client libraries (MV3 CSP compliant)
 │   ├── browser-image-compression.js
 │   ├── jspdf.umd.min.js

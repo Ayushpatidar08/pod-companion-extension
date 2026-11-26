@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="100%" height="100%" style="background-color:#0F172A; font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+  <defs>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <rect x="30" y="25" width="840" height="310" rx="10" fill="#1E293B" filter="url(#shadow)"/>
+  
+  <!-- Window Header -->
+  <rect x="30" y="25" width="840" height="42" rx="10" fill="#334155"/>
+  <circle cx="55" cy="46" r="6" fill="#EF4444"/>
+  <circle cx="75" cy="46" r="6" fill="#F59E0B"/>
+  <circle cx="95" cy="46" r="6" fill="#10B981"/>
+  <text x="140" y="51" font-size="14" font-weight="bold" fill="#F8FAFC">Extensions</text>
+
+  <!-- Developer mode header bar mockup -->
+  <g transform="translate(60, 85)">
+    <rect width="780" height="65" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+    <text x="25" y="38" font-size="18" font-weight="bold" fill="#F8FAFC">Extensions Dashboard</text>
+    
+    <!-- Developer Mode Toggle Area -->
+    <g transform="translate(540, 16)">
+      <rect width="215" height="34" rx="6" fill="#1E293B" stroke="#3B82F6" stroke-width="2"/>
+      <text x="15" y="22" font-size="13" font-weight="bold" fill="#F8FAFC">Developer mode</text>
+      <!-- Toggle ON visual -->
+      <rect x="155" y="6" width="46" height="22" rx="11" fill="#2563eb"/>
+      <circle cx="189" cy="17" r="8" fill="#FFFFFF"/>
+    </g>
+  </g>
+
+  <!-- Pointing Callout / Arrow -->
+  <g transform="translate(660, 155)">
+    <path d="M 80 40 L 80 10 L 90 10 L 75 0 L 60 10 L 70 10 L 70 40 Z" fill="#38BDF8"/>
+  </g>
+
+  <!-- Instructions Box -->
+  <rect x="60" y="170" width="560" height="135" rx="8" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
+  <text x="85" y="205" font-size="15" font-weight="bold" fill="#38BDF8">Step 2: Enable Developer Mode</text>
+  <text x="85" y="235" font-size="13" fill="#CBD5E1">1. Look at the top-right corner of the Extensions page.</text>
+  <text x="85" y="260" font-size="13" fill="#CBD5E1">2. Click the toggle switch labeled <tspan fill="#60A5FA" font-weight="bold">Developer mode</tspan> to turn it ON.</text>
+  <text x="85" y="285" font-size="13" fill="#94A3B8">This unlocks the "Load unpacked" button on the top-left toolbar.</text>
+</svg>
