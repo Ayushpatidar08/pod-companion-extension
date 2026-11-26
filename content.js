@@ -151,6 +151,9 @@
                 fileInput.dispatchEvent(new Event('change', { bubbles: true }));
                 fileInput.dispatchEvent(new Event('input', { bubbles: true }));
 
+                // Clean storage immediately to prevent quota bloat
+                chrome.storage.local.remove(['pendingUpload']);
+
                 showStatusBadge('Podmitra: Uploading to Cloudflare, waiting for 100%...', '#0891b2');
 
                 // Step 5: Wait for file upload to complete and Submit button to become active

@@ -5,6 +5,7 @@
   "description": "Quickly compress images to PDF and submit directly to Pod.ai",
   "permissions": [
     "storage",
+    "unlimitedStorage",
     "activeTab",
     "scripting",
     "cookies",
