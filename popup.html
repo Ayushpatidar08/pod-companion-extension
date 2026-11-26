@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pod.ai Auto-Submit</title>
+    <link rel="stylesheet" href="popup.css">
+    <!-- Use local libraries instead of CDN to comply with MV3 CSP -->
+    <script src="libs/jspdf.umd.min.js"></script>
+    <script src="libs/browser-image-compression.js"></script>
+    <script src="libs/pdf.min.js"></script>
+    <script src="libs/pdf-lib.min.js"></script>
+    <script src="libs/mammoth.browser.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h2>Pod.ai Submitter</h2>
+            <p>Convert, Compress & Submit</p>
+        </div>
+
+        <div id="activity-tab" class="tab-content active">
+            <div id="setup-section" class="section">
+                <label for="cohortSelect">Select Lab Activity:</label>
+                <select id="cohortSelect">
+                    <option value="">Loading activities...</option>
+                </select>
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 8px;">
+                    <label style="font-size: 12px; display: flex; align-items: center; gap: 4px; cursor: pointer;">
+                        <input type="checkbox" id="scanOldCheckbox"> Include Old Subjects
+                    </label>
+                    <button id="refreshBtn" class="btn-secondary" style="margin: 0; padding: 4px 8px; font-size: 12px;">Refresh Labs</button>
+                </div>
+            </div>
+
+            <div class="upload-area" id="dropZone">
+                <input type="file" id="fileInput" accept=".pdf,image/*,.jpg,.jpeg,.png,.webp,.docx,.doc,.txt" multiple hidden>
+                <label for="fileInput" class="upload-btn">Select Files</label>
+                <p class="drag-text">PDF, Images (JPG/PNG) or Word (DOCX)</p>
+                <div id="fileList"></div>
+            </div>
+
+            <div class="status-box" id="statusBox" style="display: none;">
+                <p id="statusText">Status...</p>
+                <div class="progress-bar"><div id="progressFill" class="progress-fill"></div></div>
+            </div>
+
+            <div style="display: flex; gap: 8px;">
+                <button id="downloadBtn" class="btn-secondary" style="flex: 1; padding: 10px; font-weight: 600; display: none;">Download PDF</button>
+                <button id="submitBtn" class="btn-primary" style="flex: 2;" disabled>Upload to Pod.ai</button>
+            </div>
+        </div>
+
+        <div id="attendance-tab" class="tab-content">
+            <div id="attendance-list" class="section">
+                <p style="font-size:12px; color:gray; text-align:center;">Loading Attendance...</p>
+            </div>
+            <button id="refreshAttendanceBtn" class="btn-secondary">Refresh Attendance</button>
+        </div>
+    </div>
+    
+    <div class="navbar">
+        <button id="nav-activity" class="nav-item active">Activity</button>
+        <button id="nav-attendance" class="nav-item">Attendance</button>
+    </div>
+    <script type="module" src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "Pod Auto-Submit",
+  "version": "1.0",
+  "description": "Quickly compress images to PDF and submit directly to Pod.ai",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting",
+    "cookies",
+    "webRequest",
+    "tabs"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://medicaps.pod.ai/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "host_permissions": [
+    "http://localhost/*",
+    "https://medicaps.pod.ai/*",
+    "https://api.pod.ai/*"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  }
+}
