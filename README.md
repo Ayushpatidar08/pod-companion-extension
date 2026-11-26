@@ -4,6 +4,38 @@ All-in-one Google Chrome Extension (Manifest V3) for Pod.ai: Real-Time Attendanc
 
 ---
 
+## Quick Start: Visual Installation Guide
+
+New users can install and run the extension in 4 simple steps:
+
+### Step 1: Open Chrome Extensions Page
+Open Chrome, Edge, or Brave. In the address bar, type `chrome://extensions` and press **Enter**.
+
+![Step 1 - Open Extensions Page](docs/images/step1_chrome_extensions.png)
+
+---
+
+### Step 2: Turn ON Developer Mode
+Look at the top-right corner of the Extensions dashboard and toggle the **Developer mode** switch to **ON**.
+
+![Step 2 - Enable Developer Mode](docs/images/step2_developer_mode.png)
+
+---
+
+### Step 3: Click "Load unpacked" & Select Folder
+Click the **Load unpacked** button in the top-left toolbar. Select your extracted project folder (`D:\pod-auto-submit-extension`).
+
+![Step 3 - Load Unpacked](docs/images/step3_load_unpacked.png)
+
+---
+
+### Step 4: Verify and Pin the Extension
+The **Pod Auto-Submit** extension card will appear in your list. Click the puzzle icon in Chrome toolbar and pin the extension for 1-click access.
+
+![Step 4 - Pin and Ready](docs/images/step4_pin_and_ready.png)
+
+---
+
 ## 1. Project Overview
 
 Students using the Pod.ai academic portal frequently face three repetitive friction points:
@@ -64,39 +96,7 @@ Students using the Pod.ai academic portal frequently face three repetitive frict
 
 ---
 
-## 4. Visual Step-by-Step Installation Guide
-
-Follow these simple steps with pictures to install and run the extension on your browser.
-
-### Step 1: Open Chrome Extensions Page
-Open your Chrome, Edge, or Brave browser. In the address bar, type `chrome://extensions` and press **Enter**.
-
-![Step 1 - Open Extensions Page](docs/images/step1_chrome_extensions.png)
-
----
-
-### Step 2: Turn ON Developer Mode
-Look at the top-right corner of the Extensions dashboard and toggle the **Developer mode** switch to **ON**.
-
-![Step 2 - Enable Developer Mode](docs/images/step2_developer_mode.png)
-
----
-
-### Step 3: Click "Load unpacked" and Select Folder
-Click the **Load unpacked** button in the top-left toolbar. In the folder picker window, select your project folder (for example: `D:\pod-auto-submit-extension`).
-
-![Step 3 - Load Unpacked](docs/images/step3_load_unpacked.png)
-
----
-
-### Step 4: Verify and Pin the Extension
-The **Pod Auto-Submit** extension card will appear in your list. Click the puzzle icon in Chrome toolbar and pin the extension for 1-click access.
-
-![Step 4 - Pin and Ready](docs/images/step4_pin_and_ready.png)
-
----
-
-## 5. User Workflow (How to Use)
+## 4. User Workflow (How to Use)
 
 ### Checking Attendance
 1. Ensure you are logged into your Pod.ai portal in Chrome (`medicaps.pod.ai`).
@@ -123,7 +123,7 @@ The **Pod Auto-Submit** extension card will appear in your list. Click the puzzl
 
 ---
 
-## 6. Project Structure
+## 5. Project Structure
 
 ```text
 pod-companion-extension/
@@ -151,7 +151,7 @@ pod-companion-extension/
 
 ---
 
-## 7. Troubleshooting
+## 6. Troubleshooting
 
 - **No subjects found / Auth error:**  
   Make sure you are logged in to `medicaps.pod.ai` on the same Chrome browser profile. Then click **Refresh Labs**.
@@ -162,7 +162,7 @@ pod-companion-extension/
 
 ---
 
-## 8. License & Author
+## 7. License & Author
 
 - **Developer:** Ayush Patidar (`Ayushpatidar08`)
 - **Institution:** Medi-Caps University
